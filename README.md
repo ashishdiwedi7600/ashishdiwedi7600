@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=200&section=header&text=Ashish%20Diwedi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%208%2B%20Years%20%7C%20AI%2FLLM%20Systems&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=200&section=header&text=Ashish%20Diwedi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%205%2B%20Years%20%7C%20AI%2FLLM%20Systems&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://linkedin.com/in/ashish-diwedi-3443a0170">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-Full Stack Developer with **8 years** of experience building scalable, high-performance web applications across media, OTT/streaming, healthcare, and AI SaaS. I specialize in **React.js / Next.js**, **Node.js / Fastify**, and integrating **LLMs (Anthropic Claude API)** into real production workflows — resume parsing, AI scoring, and autonomous interview agents.
+Full Stack Developer with **5 years** of experience building scalable, high-performance web applications across media, OTT/streaming, healthcare, and AI SaaS. I specialize in **React.js / Next.js**, **Node.js / Fastify**, and integrating **LLMs (Anthropic Claude API)** into real production workflows — resume parsing, AI scoring, and autonomous interview agents.
 
 Currently building **HireHub**, an AI-powered ATS and hiring platform, as my flagship project — and delivering client work through **Wrocus Technologies** for major Indian media companies.
 
@@ -99,6 +99,7 @@ Currently building **HireHub**, an AI-powered ATS and hiring platform, as my fla
 
 | Client | Project | Impact |
 |---|---|---|
+| **HT Media** | Hindustan Olympiad | Next.js ,Express.js , MongoDb |
 | **Times of India Group** | BombayTimes, TOIFA, TFNA | Next.js SSR for 10M+ monthly users, 40% faster loads |
 | **HT Media** | OTTplay Streaming Platform | Custom Video.js player (DRM, HLS) across 10+ providers |
 | **Network18** | News18 Regional Websites | SSR/SSG portals in 4 languages (Hindi, Tamil, Telugu, Bengali) |
